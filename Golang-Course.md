@@ -1,8 +1,5 @@
 Welcome to the golang-journey wiki!
-The main program is at [Readme](/gudata/golang-journey/blob/main/Readme.md)
 
-
-# Golang Course
 
 This is a skeleton map for the summer Golang course.
 This roadmap is for a backend developer of microservices.
